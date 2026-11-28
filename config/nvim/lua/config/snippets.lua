@@ -103,10 +103,6 @@ autocmd('FileType', {
       vim.snippet.expand('```$1\n$2\n```')
     end)
 
-    map('i', '**', function()
-      vim.snippet.expand('**$1** $0')
-    end)
-
     map('i', '![', function()
       vim.snippet.expand('![$1]($2) $0')
     end)

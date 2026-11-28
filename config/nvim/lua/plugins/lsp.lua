@@ -74,7 +74,7 @@ lsp('emmet_language_server', {
   init_options = {
     showSuggestionsAsSnippets = true,
     showAbbreviationSuggestions = true,
-  }
+  },
 })
 
 -- go

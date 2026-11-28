@@ -52,13 +52,13 @@ theme = 'onedarkv'
 
 # Markup
 'markup.heading' = { fg = 'fg' }
-'markup.raw.inline' = { fg = 'fg' }
-'markup.bold' = { fg = 'fg' }
+'markup.raw.inline' = { fg = 'green' }
+'markup.bold' = { fg = 'red' }
 'markup.italic' = { fg = 'fg' }
 'markup.strikethrough' = { modifiers = ['crossed_out'] }
 'markup.list' = { fg = 'fg' }
 'markup.quote' = { fg = 'fg' }
-'markup.link.url' = { fg = 'fg' }
+'markup.link.url' = { fg = 'blue' }
 'markup.link.text' = { fg = 'fg' }
 
 # UI
