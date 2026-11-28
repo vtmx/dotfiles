@@ -127,7 +127,8 @@ gpa() {
     echo "error: no commit message provided" >&2
     return 1
   fi
-  git commit -a -m "${msg^}"
+  git add -A
+  git commit -m "${msg^}"
   git push
 }
 
