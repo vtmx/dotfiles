@@ -1,0 +1,95 @@
+arrow_navigation_scoped = false
+background_transparency = 15
+browser_column_width = 544
+browser_density = "compact"
+browser_density_custom_px = 0
+browser_mode = "list"
+case_sensitive_sort = false
+check_for_updates = true
+columns_mirror_selection = true
+columns_show_sizes = true
+corner_roundness = 16
+cross_volume_drop_strategy = "always-ask"
+date_format = "relative"
+element_glow = false
+explorer_file_clicks = 2
+explorer_folder_clicks = 2
+file_icon_colors = "brand"
+filter_include_subfolders = true
+folder_peeking = false
+folders_first = true
+frame_density = "compact"
+frame_density_custom_px = 0
+frosted_glass = true
+grid_file_clicks = 2
+grid_folder_clicks = 2
+group_by_type = false
+icons_thumbnail_size = 64
+interface_renderer = "system"
+language = "auto"
+list_file_clicks = 2
+list_folder_clicks = 1
+list_hidden_columns = ["mode"]
+mode = "theme"
+natural_sort = true
+open_folder_after_drop = false
+preview_autoplay = false
+preview_muted = false
+preview_text_wrap = true
+preview_video_start = 0
+preview_volume = 0.4028489887714386
+raised_surface_transparency = 10
+reduce_motion = false
+release_channel = "stable"
+remember_folder_views = true
+render_documents_by_default = true
+restore_tabs = false
+scrollbar_expand_on_hover = true
+scrollbar_hover_width = 8
+search_entry_limit = 200000
+search_open_files_directly = false
+search_time_limit = 10
+show_hidden = false
+show_keybinding_hints = true
+show_thumbnails = true
+sidebar_compact = false
+sidebar_devices_collapsed = true
+sidebar_expanded = true
+sidebar_order = [
+    "home",
+    "trash",
+    "network",
+    "recent",
+    "desktop",
+    "documents",
+    "downloads",
+    "music",
+    "pictures",
+    "videos",
+]
+sidebar_pinned_collapsed = true
+sidebar_show_desktop = false
+sidebar_show_documents = true
+sidebar_show_downloads = true
+sidebar_show_home = true
+sidebar_show_music = true
+sidebar_show_network = false
+sidebar_show_pictures = true
+sidebar_show_recent = true
+sidebar_show_trash = true
+sidebar_show_videos = true
+single_click_previews = true
+sort_direction = "ascending"
+sort_key = "name"
+stl_thumbnails = false
+tenxer_mode = false
+terminal = "auto"
+text_size = 14
+theme = "onedarkv"
+thumbnail_workers = 4
+transparency_enabled = false
+type_to_search = true
+unfocused_transparency_multiplier = 1.25
+unit_system = "metric"
+video_preview_backend = "automatic"
+watch_network_folders = true

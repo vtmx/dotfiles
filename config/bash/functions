@@ -365,7 +365,7 @@ ren() {
 }
 
 # Link simbolic in working dir
-lnwd() {
+lwd() {
   [[ $1 && $2 ]] || {
     echo 'usage: lnwd <file-or-dir> <path>' >&2
     return 1
@@ -491,7 +491,7 @@ sync() {
 
 # tesseract
 tes() {
-  tesseract $1 stdout -l por
+  tesseract "$1" "$2" -l por+eng
 }
 
 # Move to trash

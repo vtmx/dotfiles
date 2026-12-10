@@ -92,12 +92,12 @@ super + ctrl + KP_{End,Down,Next,Left,Begin,Right,Home,Up,Prior}
   bspc node -d '^{1,2,3,4,5,6,7,8,9}'
 
 # Apps
-super + {a,b,e,g,p,t,s,v}
-  {pamac-manager,zen-browser,pcmanfm-qt,steam,kcolorchooser,qbittorrent,flameshot gui,code}
+super + {a,b,e,g,p,t,s}
+  {pamac-manager,zen-browser,strata,steam,kcolorchooser,qbittorrent,flameshot gui}
 
 # Alternate
 super + alt + {b,e,p}
-  {firefox,thunar,bitwarden-desktop}
+  {firefox,pcmanfm-qt,bitwarden-desktop}
 
 # Terminal
 super + {_,alt + }Return

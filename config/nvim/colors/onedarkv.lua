@@ -634,7 +634,7 @@ local hl_groups = {
   ['@markup.list.markdown'] = { link = 'markdownListMarker' },
   ['@markup.raw.block.markdown'] = { link = 'Normal' },
   ['@markup.raw'] = { link = 'Normal' },
-  ['@markup.strong'] = { link = 'markdownBold' },
+  ['@markup.strong'] = { link = 'Normal' },
   ['@markup.underline'] = { link = 'Normal' },
   ['@spell.markdown'] = { link = 'Normal' },
 

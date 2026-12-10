@@ -117,14 +117,15 @@ autocmd('BufRead', {
 })
 
 -- Trim whitespace when save
-autocmd('BufWritePre', {
-  group = general_group,
-  callback = function()
-    local save_cursor = vim.fn.getpos('.')
-    vim.cmd([[%s/\s\+$//e]])
-    vim.fn.setpos('.', save_cursor)
-  end
-})
+-- Today use a function
+-- autocmd('BufWritePre', {
+--   group = general_group,
+--   callback = function()
+--     local save_cursor = vim.fn.getpos('.')
+--     vim.cmd([[%s/\s\+$//e]])
+--     vim.fn.setpos('.', save_cursor)
+--   end
+-- })
 
 -- Close help with 'q'
 autocmd('FileType', {

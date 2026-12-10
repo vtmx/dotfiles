@@ -217,44 +217,12 @@ end
 
 usercmd('ToggleWrap', M.toggle_wrap, {})
 
--- function M.is_netrw_open()
---   for _, buf in ipairs(vim.api.nvim_list_bufs()) do
---     if vim.api.nvim_buf_get_option(buf, 'filetype') == 'netrw' then
---       return true
---     end
---   end
---   return false
--- end
---
--- function M.close_netrw()
---   for _, buf in ipairs(vim.api.nvim_list_bufs()) do
---     if vim.api.nvim_buf_get_option(buf, 'filetype') == 'netrw' then
---       vim.api.nvim_buf_delete(buf, { force = true })
---       vim.notify('Netrw has been closed')
---       return
---     end
---   end
---   vim.notify('Netrw is not open')
--- end
---
--- function M.toggle_ex()
---   if M.is_netrw_open() then
---     M.close_netrw()
---   else
---     vim.cmd('Ex')
---   end
--- end
---
--- usercmd('ToggleEx', M.toggle_ex, {})
---
--- function M.toggle_lex()
---   if M.is_netrw_open() then
---     M.close_netrw()
---   else
---     vim.cmd('Lex')
---   end
--- end
---
--- usercmd('ToggleLex', M.toggle_lex, {})
+function M.trim()
+  local save_cursor = vim.fn.getpos('.')
+  vim.cmd([[%s/\s\+$//e]])
+  vim.fn.setpos('.', save_cursor)
+end
+
+usercmd('Trim', M.trim, {})
 
 return M
