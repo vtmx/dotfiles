@@ -30,12 +30,18 @@ user_pref("widget.use-xdg-desktop-portal.open-uri", 1);
 user_pref("widget.use-xdg-desktop-portal.settings", 1);
 
 // Zen
+user_pref("zen.glance.activation-method", "alt");
 user_pref("zen.library.enabled", false);
+user_pref("zen.library.last-tab", "download");
+user_pref("zen.library.migrated-downloads-button", true);
+user_pref("zen.little-window.intro-dismissed", true);
 user_pref("zen.tabs.show-newtab-vertical", false);
 user_pref("zen.theme.acrylic-elements", false);
+user_pref("zen.theme.acrylic-urlbar", false);
 user_pref("zen.theme.border-radius", 4);
 user_pref("zen.theme.content-element-separation", 8);
 user_pref("zen.theme.gradient.show-custom-colors", false);
+user_pref("zen.ui.migration.compact-mode-button-added", false);
 user_pref("zen.urlbar.behavior", "normal");
 user_pref("zen.view.compact.enable-at-startup", false);
 user_pref("zen.view.show-newtab-button-top", false);
