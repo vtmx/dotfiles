@@ -35,7 +35,7 @@ natural_sort = true
 open_folder_after_drop = false
 preview_autoplay = false
 preview_muted = false
-preview_text_wrap = true
+preview_text_wrap = false
 preview_video_start = 0
 preview_volume = 0.4028489887714386
 raised_surface_transparency = 10
@@ -53,7 +53,7 @@ show_hidden = false
 show_keybinding_hints = true
 show_thumbnails = true
 sidebar_compact = false
-sidebar_devices_collapsed = true
+sidebar_devices_collapsed = false
 sidebar_expanded = true
 sidebar_order = [
     "home",
@@ -67,7 +67,7 @@ sidebar_order = [
     "pictures",
     "videos",
 ]
-sidebar_pinned_collapsed = true
+sidebar_pinned_collapsed = false
 sidebar_show_desktop = false
 sidebar_show_documents = true
 sidebar_show_downloads = true

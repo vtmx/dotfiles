@@ -128,6 +128,9 @@ local hl_groups = {
   StatusLine = { link = 'Normal' },
   StatusLineNC = { link = 'Normal' },
 
+  -- Statusline
+  StatusLineRemote = { link = 'Normal' },
+
   -- Spell
   SpellBad = { sp = c.red, undercurl = true },
   SpellCap = { sp = c.blue, undercurl = true },
