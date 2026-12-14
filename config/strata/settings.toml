@@ -53,7 +53,7 @@ show_hidden = false
 show_keybinding_hints = true
 show_thumbnails = true
 sidebar_compact = false
-sidebar_devices_collapsed = false
+sidebar_devices_collapsed = true
 sidebar_expanded = true
 sidebar_order = [
     "home",
