@@ -243,6 +243,23 @@ alias vs="(cd $HOME/.config/nvim && $EDITOR lua/config/snippets.lua)"
 alias vt="(cd $HOME/.config/nvim && $EDITOR colors/onedarkv.lua)"
 alias vu="(cd $HOME/.config/nvim && $EDITOR lua/config/utils.lua)"
 
+# vlang
+alias vld="vl doc"
+alias vlf="vl fmt"
+alias vlh="vl help"
+alias vlin="vl install"
+alias vli="vl init"
+alias vlls="vl list"
+alias vln="vl new"
+alias vlrm="vl remove"
+alias vlr="vl run main.v"
+alias vls="vl search"
+alias vlt="vl test"
+alias vlu="vl update"
+alias vlup="vl upgrade"
+alias vlv="vl version"
+alias vlw="vl watch"
+
 # yarn
 alias ya="yarn add"
 alias yb="yarn build"
