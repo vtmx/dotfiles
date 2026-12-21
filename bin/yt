@@ -49,7 +49,15 @@ main() {
 
   # Get title of video
   if [[ -z "$filename" ]]; then
-    filename=$(yt-dlp --no-warnings --js-runtimes node --print filename -o "%(title)s" "$url")
+    local title_args=(
+      --no-warnings
+      --js-runtimes node
+      --cookies-from-browser "firefox:$HOME/.config/zen/"
+      --print "%(title)s"
+      "$url"
+    )
+
+    filename=$(yt-dlp "${title_args[@]}")
   fi
 
   # Transform filename
@@ -66,6 +74,7 @@ main() {
     --progress-template "Downloading: %(progress._percent_str)s"
     --js-runtimes node
     --remote-components ejs:github
+    --cookies-from-browser "firefox:$HOME/.config/zen/"
     --output "$filename"
     "$url"
   )
@@ -85,7 +94,7 @@ main() {
 
 transform_filename() {
   # Remove chars
-  filename="${filename//[\'\"\“\”\[\]\(\)\/\⧸]/}"
+  filename="${filename//[\'\"\“\”＂＇（）［］\[\]\(\)\/\⧸]/}"
 
   # Remove punct exepct -
   filename="${filename//[[:punct:]&&[^-]]/}"

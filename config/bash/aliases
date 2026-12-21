@@ -279,7 +279,16 @@ alias ytp='yt-dlp \
 -x \
 --audio-format mp3 \
 --replace-in-metadata title " " "-" \
+--restrict-filenames \
+--add-metadata \
+--embed-thumbnail \
+--no-warnings \
+--progress-template "Downloading: %(progress._percent_str)s" \
+--js-runtimes node \
+--remote-components ejs:github \
+--cookies-from-browser firefox:$HOME/.config/zen/ \
 --output "%(playlist_index|02)s-%(title)s.%(ext)s"'
+
 alias ytu="yt-dlp -update"
 
 # lite-xl
